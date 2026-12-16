@@ -2,7 +2,7 @@
 
 **Version 1.2.1 • Lunark • Pokémon Pokopia 3.0.0 • Recompia sous Windows x64 • Solo uniquement**
 
-PokoBuild permet de construire sans dépenser de matériaux, de raccourcir les délais et de lancer certains chantiers avec un seul Pokémon. Chaque option se règle séparément.
+PokoBuild permet de construire sans aucune ressource, de réduire le temps de construction jusqu'à 90 % et de réaliser les travaux de construction, de relocalisation et de démolition avec un seul Pokémon. Chaque fonctionnalité est configurable indépendamment.
 
 ## Installer le mod
 
@@ -19,7 +19,7 @@ PokoBuild permet de construire sans dépenser de matériaux, de raccourcir les d
 | Temps de construction | 1,0 | 0,1 pour passer de 60 à 6 minutes |
 | Chantiers avec un seul Pokémon | Désactivée | Activée |
 
-L’option à un seul Pokémon conserve la première spécialité demandée. Elle a été testée en construction et en relocalisation sur plusieurs types de bâtiments. Elle reste expérimentale et laisse les chantiers scénarisés inchangés.
+L'option permettant de travailler avec un seul Pokémon a été testée avec succès pour la construction, la relocalisation et la démolition de plusieurs types de bâtiments.
 
 ## Code et licence
 
