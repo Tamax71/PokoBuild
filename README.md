@@ -30,7 +30,7 @@ Indique la version du jeu, le type de bâtiment, l’action tentée et les régl
 Projet conçu et testé par Lunark avec l’aide de l’IA pour la programmation. Les commandes de compilation et de test figurent dans [README.txt](README.txt). Crée le dossier `bin/windows-x64` avant l’édition des liens.
 
 - PokoBuild est distribué sous [licence MIT](LICENSE).
-- La réduction des délais adapte le travail des contributeurs de [Pokopia Pace](https://github.com/imhlq/pokopia-pace). Voir [PACE-LICENSE](PACE-LICENSE).
-- Le SDK Modtopia est fourni sous [licence MIT](SDK-LICENSE). Voir les [informations de provenance](vendor/modtopia/UPSTREAM.json).
+- La réduction des délais adapte le travail des contributeurs de [Pokopia Pace](https://github.com/imhlq/pokopia-pace). Voir [PACE-LICENSE](third-party/PACE-LICENSE).
+- Le SDK Modtopia est fourni sous [licence MIT](third-party/SDK-LICENSE). Voir les [informations de provenance](vendor/modtopia/UPSTREAM.json).
 
 PokoBuild est un mod indépendant et non officiel. Aucun fichier du jeu n’est fourni.
