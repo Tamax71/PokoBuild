@@ -1,0 +1,84 @@
+id = "pokopia_builder"
+name = "PokoBuild"
+version = "1.2.1"
+authors = ["Lunark"]
+license = "MIT"
+description = "Construction gratuite et réduction du temps de construction en solo. Limitation expérimentale à un Pokémon avec une seule spécialité conservée. Solo uniquement."
+loader = ">=0.7.0 <1.0.0"
+game = ["3.0.0"]
+affects = "gameplay"
+
+[[settings]]
+key = "free_build"
+type = "bool"
+default = false
+label = "Construction gratuite"
+
+[[hooks."3.0.0"]]
+name = "cost"
+target = "main+0x1169220"
+word = 0x0b080388
+kind = "take_over"
+
+[[hooks."3.0.0"]]
+name = "open_screen"
+target = "main+0xb77838"
+word = 0x90015b69
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "close_screen"
+target = "main+0x91538c"
+word = 0xd503237f
+kind = "observe"
+
+[[settings]]
+key = "wait"
+type = "number"
+min = 0.1
+max = 1
+step = 0.1
+default = 1
+label = "Temps de construction (1 = normal, 0.1 = 10 %)"
+
+[[hooks."3.0.0"]]
+name = "construction_wait"
+target = "main+0x81565c"
+word = 0xa9444ff4
+kind = "take_over"
+
+[[hooks."3.0.0"]]
+name = "requirements"
+target = "main+0x925cfc"
+word = 0x390166a0
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "start_trace"
+target = "main+0x91a45c"
+word = 0x12001c28
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "state_trace"
+target = "main+0x91fe24"
+word = 0xd503237f
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "dispatch_trace"
+target = "main+0x92b640"
+word = 0x97e72348
+kind = "observe"
+
+[[settings]]
+key = "one_worker"
+type = "bool"
+default = false
+label = "Chantiers avec un seul Pokémon (expérimental)"
+
+[[hooks."3.0.0"]]
+name = "worker_limit"
+target = "main+0x11699bc"
+word = 0xd0012bd7
+kind = "take_over"
