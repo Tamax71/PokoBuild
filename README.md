@@ -19,11 +19,7 @@ PokoBuild permet de construire sans dépenser de matériaux, de raccourcir les d
 | Temps de construction | 1,0 | 0,1 pour passer de 60 à 6 minutes |
 | Chantiers avec un seul Pokémon | Désactivée | Activée |
 
-L’option à un seul Pokémon conserve la première spécialité demandée. Elle a été testée en construction et en relocalisation sur plusieurs types de bâtiments, dont la maison feuille. Elle reste expérimentale et laisse les chantiers scénarisés inchangés.
-
-## Signaler un problème
-
-Indique la version du jeu, le type de bâtiment, l’action tentée et les réglages utilisés. Les lignes utiles du journal contiennent `PKBUILDER`. Retire les informations personnelles avant de les publier.
+L’option à un seul Pokémon conserve la première spécialité demandée. Elle a été testée en construction et en relocalisation sur plusieurs types de bâtiments. Elle reste expérimentale et laisse les chantiers scénarisés inchangés.
 
 ## Code et licence
 
