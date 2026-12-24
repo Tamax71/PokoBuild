@@ -1,92 +1,92 @@
-name: "Report a bug (EN)"
-description: "Report a problem encountered with PokoBuild."
-title: "[Bug EN] "
+name: "Signaler un bug (FR)"
+description: "Signaler un problème rencontré avec PokoBuild."
+title: "[Bug FR] "
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for your help! Test in single-player mode, back up your save and disable mods with overlapping features before retrying if possible.
-        Do not post personal information or your save publicly.
+        Merci pour votre aide ! Testez en solo, sauvegardez votre partie et désactivez les mods ayant les mêmes fonctionnalités avant de réessayer si possible.
+        N’envoyez pas de données personnelles ni de sauvegarde en public.
   - type: dropdown
     id: platform
     attributes:
-      label: "Platform"
+      label: "Plateforme utilisée"
       options:
         - Windows x64
-        - Linux x64 (including Steam Deck)
+        - Linux x64 (dont Steam Deck)
         - Linux ARM64
         - Android ARM64
         - macOS Apple Silicon (ARM64)
-        - Other / Not sure
+        - Autre / Je ne sais pas
     validations:
       required: true
   - type: input
     id: recompia
     attributes:
-      label: "Recompia version"
-      placeholder: "e.g. 0.25.11"
+      label: "Version de Recompia"
+      placeholder: "Ex. 0.25.11"
     validations:
       required: true
   - type: input
     id: game
     attributes:
-      label: "Pokémon Pokopia version"
-      placeholder: "e.g. 3.0.0"
+      label: "Version de Pokémon Pokopia"
+      placeholder: "Ex. 3.0.0"
     validations:
       required: true
   - type: input
     id: mod_version
     attributes:
-      label: "PokoBuild version"
-      placeholder: "e.g. 1.2.2"
+      label: "Version de PokoBuild"
+      placeholder: "Ex. 1.2.2"
     validations:
       required: true
   - type: checkboxes
     id: features
     attributes:
-      label: "Enabled PokoBuild options"
-      description: "Select only the options enabled when the problem occurred. Include the time multiplier in the description if applicable."
+      label: "Options activées dans PokoBuild"
+      description: "Cochez uniquement les options activées au moment du problème. Indiquez le multiplicateur dans la description si le temps est modifié."
       options:
-        - label: "Free construction"
-        - label: "Reduced construction time"
-        - label: "Single Pokémon for building work"
+        - label: "Construction gratuite"
+        - label: "Réduction du temps de construction"
+        - label: "Chantiers avec un seul Pokémon"
   - type: textarea
     id: problem
     attributes:
-      label: "Describe the bug and how to reproduce it"
-      description: "Building type, action (construction, relocation or demolition), steps, expected and actual results. Include the multiplier if relevant."
+      label: "Décrivez le bug et comment le reproduire"
+      description: "Type de bâtiment, action (construction, relocalisation ou démolition), étapes, résultat attendu et résultat obtenu. Indiquez le multiplicateur si pertinent."
       placeholder: |
-        Building and action:
-        Steps:
-        Expected result:
-        Actual result:
+        Bâtiment et action :
+        Étapes :
+        Résultat attendu :
+        Résultat obtenu :
     validations:
       required: true
   - type: dropdown
     id: frequency
     attributes:
-      label: "How often does it occur?"
+      label: "Fréquence du problème"
       options:
-        - Every time
-        - Sometimes
-        - Only once
-        - Not sure
+        - À chaque fois
+        - Parfois
+        - Une seule fois
+        - Je ne sais pas
     validations:
       required: true
   - type: checkboxes
     id: checks
     attributes:
-      label: "Troubleshooting completed (optional)"
+      label: "Vérifications effectuées (facultatif)"
       options:
-        - label: "I tested in single-player mode."
-        - label: "I disabled other mods with overlapping features."
-        - label: "I restarted Recompia and tried again."
+        - label: "J’ai testé en solo."
+        - label: "J’ai désactivé les autres mods ayant des fonctionnalités similaires."
+        - label: "J’ai redémarré Recompia et réessayé."
   - type: textarea
     id: files
     attributes:
-      label: "Files and screenshots"
+      label: "Fichiers et captures d’écran"
       description: |
-        Attach pkp.log (or pkp(...).log) from the affected session and a screenshot of the PokoBuild settings. A screenshot/video of the bug, a list of other mods and the crash report (if applicable) are useful. If a file is unavailable, say so. Remove personal information.
-      placeholder: "Drag your files here, or explain which files are unavailable."
+        Joignez le journal pkp.log (ou pkp(...).log) de la session où le problème s'est produit et une capture des réglages de PokoBuild. Une capture/vidéo du bug, la liste des autres mods et le rapport de plantage (si crash) sont utiles. Si vous ne trouvez pas un fichier, indiquez-le. Masquez les données personnelles.
+      placeholder: "Faites glisser vos fichiers ici ou indiquez ceux qui manquent."
     validations:
       required: true
