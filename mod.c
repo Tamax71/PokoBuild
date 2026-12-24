@@ -75,4 +75,5 @@ if(h->hook(m,"cost",cost,m)!=MT_OK || h->hook(m,"open_screen",open_screen,m)!=MT
 if(h->hook(m,"construction_wait",construction_wait,m)!=MT_OK)return MT_ERR;
 if(h->hook(m,"requirements",requirements,m)!=MT_OK||h->hook(m,"start_trace",start_trace,m)!=MT_OK||h->hook(m,"state_trace",state_trace,m)!=MT_OK||h->hook(m,"dispatch_trace",dispatch_trace,m)!=MT_OK)return MT_ERR;
 if(h->hook(m,"worker_limit",worker_limit,m)!=MT_OK)return MT_ERR;
-if(h->on_config_changed(m,changed,m)!=MT_OK)return MT_ERR;changed(m,0,0);h->log(m,MT_LOG_INFO,"PKBUILDER 1.2.1 experimental multi-specialty limit");return MT_OK;}
+if(h->on_config_changed(m,changed,m)!=MT_OK)return MT_ERR;
+changed(m,0,0);h->log(m,MT_LOG_INFO,"PKBUILDER 1.2.1 experimental multi-specialty limit");return MT_OK;}

@@ -1,12 +1,14 @@
 id = "pokopia_builder"
 name = "PokoBuild"
-version = "1.2.1"
+version = "1.2.2"
 authors = ["Lunark"]
 license = "MIT"
-description = "Construction gratuite et réduction du temps de construction en solo. Limitation expérimentale à un Pokémon avec une seule spécialité conservée. Solo uniquement."
+description = "Construction sans ressources, réduction du temps de construction jusqu’à 90 % et chantiers avec un seul Pokémon (construction, relocalisation et démolition). Solo uniquement."
 loader = ">=0.7.0 <1.0.0"
 game = ["3.0.0"]
 affects = "gameplay"
+platforms = ["windows-x64", "linux-x64", "linux-arm64", "android-arm64", "macos-arm64"]
+homepage = "https://github.com/Tamax71/PokoBuild"
 
 [[settings]]
 key = "free_build"
