@@ -1,0 +1,92 @@
+name: "Report a bug (EN)"
+description: "Report a problem encountered with PokoBuild."
+title: "[Bug EN] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your help! Test in single-player mode, back up your save and disable mods with overlapping features before retrying if possible.
+        Do not post personal information or your save publicly.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Platform"
+      options:
+        - Windows x64
+        - Linux x64 (including Steam Deck)
+        - Linux ARM64
+        - Android ARM64
+        - macOS Apple Silicon (ARM64)
+        - Other / Not sure
+    validations:
+      required: true
+  - type: input
+    id: recompia
+    attributes:
+      label: "Recompia version"
+      placeholder: "e.g. 0.25.11"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: "Pokémon Pokopia version"
+      placeholder: "e.g. 3.0.0"
+    validations:
+      required: true
+  - type: input
+    id: mod_version
+    attributes:
+      label: "PokoBuild version"
+      placeholder: "e.g. 1.2.2"
+    validations:
+      required: true
+  - type: checkboxes
+    id: features
+    attributes:
+      label: "Enabled PokoBuild options"
+      description: "Select only the options enabled when the problem occurred. Include the time multiplier in the description if applicable."
+      options:
+        - label: "Free construction"
+        - label: "Reduced construction time"
+        - label: "Single Pokémon for building work"
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Describe the bug and how to reproduce it"
+      description: "Building type, action (construction, relocation or demolition), steps, expected and actual results. Include the multiplier if relevant."
+      placeholder: |
+        Building and action:
+        Steps:
+        Expected result:
+        Actual result:
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: "How often does it occur?"
+      options:
+        - Every time
+        - Sometimes
+        - Only once
+        - Not sure
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Troubleshooting completed (optional)"
+      options:
+        - label: "I tested in single-player mode."
+        - label: "I disabled other mods with overlapping features."
+        - label: "I restarted Recompia and tried again."
+  - type: textarea
+    id: files
+    attributes:
+      label: "Files and screenshots"
+      description: |
+        Attach pkp.log (or pkp(...).log) from the affected session and a screenshot of the PokoBuild settings. A screenshot/video of the bug, a list of other mods and the crash report (if applicable) are useful. If a file is unavailable, say so. Remove personal information.
+      placeholder: "Drag your files here, or explain which files are unavailable."
+    validations:
+      required: true
